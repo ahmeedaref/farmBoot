@@ -1,0 +1,80 @@
+.design-toolbar {
+  padding: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.toolbar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.toolbar-header h3 {
+  margin: 0;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.new-design-btn {
+  padding: 0.5rem 1rem;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: background 0.3s;
+}
+
+.new-design-btn:hover {
+  background: #5568d3;
+}
+
+.designs-list {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.design-item {
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.design-item:hover {
+  background: #f5f5f5;
+  border-color: #667eea;
+}
+
+.design-item.active {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+.design-name {
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.design-meta {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.design-item.active .design-meta {
+  opacity: 0.9;
+}
+
+.empty-state {
+  text-align: center;
+  color: #999;
+  padding: 2rem 1rem;
+  font-size: 0.9rem;
+}
+
